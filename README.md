@@ -1,16 +1,28 @@
-# React + Vite
+# 🚗 Sistema de Gestión de Parking - Condominio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una solución integral para la administración y control de estacionamientos en complejos residenciales o condominios. Desarrollado con tecnologías modernas para garantizar eficiencia y rapidez en el registro de vehículos.
 
-Currently, two official plugins are available:
+## 🛠️ Tecnologías Utilizadas
+* **Frontend:** React.js con Vite
+* **Estilos:** Tailwind CSS
+* **Backend:** Node.js (Express)
+* **Herramientas:** Git & GitHub para control de versiones
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Funcionalidades Principales
+* **Registro de Vehículos:** Control de entrada y salida con formularios dinámicos.
+* **Gestión de Tickets:** Generación de comprobantes para los usuarios.
+* **Panel de Control:** Visualización en tiempo real de los vehículos estacionados.
+* **Reportes:** Seguimiento detallado de la actividad diaria.
 
-## React Compiler
+## 📦 Instalación y Configuración
+Para ejecutar este proyecto localmente, sigue estos pasos:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clonar el repositorio:
+   `git clone https://github.com/luisemil3001/sistema-parking-pruebas.git`
+2. Instalar dependencias:
+   `npm install`
+3. Iniciar el modo desarrollo:
+   `npm run dev`
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Desarrollado por el ING Luis Emiliano Suarez.*
